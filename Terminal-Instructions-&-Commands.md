@@ -1,8 +1,6 @@
 This is a Python/Flask application running in AWS please have in mind the following considerations:
 
-* AWS eb must be installed.
-
-* Local server must be deployed in a local environment, so use the following command lines once you create the env:
+AWS eb must be installed and local server must be deployed in a local environment, so use the following command lines once you create the env:
 
 Start the environment:
 
