@@ -15,3 +15,17 @@ Export the flask application
 Run it!
 
 `flask run`
+
+Then, once you want to deploy to your amazon enviroment (assuming you have eb command line, and you're logged in):
+
+If you added a new library requirement:
+
+`pip freeze > requirements.txt`
+
+then exit the environment:
+
+`deactivate`
+
+and deploy to AWS:
+
+`eb deploy`
